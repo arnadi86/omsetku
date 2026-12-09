@@ -1,0 +1,1837 @@
+/* =================================
+   RESET & DASAR
+================================= */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #1688c9;
+  color: #1e293b;
+  font-size: 14px;
+  min-height: 100dvh;
+}
+
+/* =================================
+   HEADER
+================================= */
+
+header {
+  background: #1688c9;
+  color: #fff;
+  padding: 0;
+  height: 40px;
+  box-shadow: 0 2px 6px #00000015;
+  position: sticky;
+  width: 100%;
+  top: 0;
+  z-index: 999;
+}
+
+header h2 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.header {
+  padding: 10px;
+  height: 40px;
+}
+
+#btnMenu {
+  background: transparent;
+  border: 0;
+  color: white;
+  cursor: pointer;
+}
+
+#btnMenu i {
+  font-size: 20px;
+}
+
+.col {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.navigasi-bulan {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+#judulBulan {
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.navigasi-bulan button {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 23px;
+  padding: 0 4px;
+  cursor: pointer;
+}
+
+/* =================================
+   KONTEN UTAMA
+================================= */
+
+main {
+  width: 100%;
+  max-width: 1000px;
+  margin: auto;
+  padding: 0;
+}
+
+#kontenPenjualan {
+  background: #fff;
+  padding: 0 6px;
+  box-shadow: 0 2px 8px #00000008;
+  min-height: calc(100dvh - 75px);
+  max-height: calc(100dvh - 75px);
+  overflow-y: auto;
+}
+
+/* =================================
+   JUDUL & HEADER TABEL
+================================= */
+
+#judulBulan {
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+}
+
+/* =================================
+   TOMBOL TAMBAH
+================================= */
+
+.header-buttons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px;/*
+  margin: 5px 0 10px;*/
+  padding: 0 6px;
+  margin: 0 auto;
+  background: white;/*
+  width: calc(100% - 12px);*/
+  width: 100%;
+  height: 35px;
+  position: sticky;
+  bottom: 0;/*
+  overflow-x: auto;*//*
+  border-top: solid 1px #1688c950;*/
+}
+
+.header-buttons button {
+  padding: 0 8px;
+  margin: 0;
+  height: 25px;
+  font-size: 10px;
+  width: 100%;
+  bottom: 0;
+  width: 25%;
+  border-radius: 6px;
+}
+
+.btn-add {
+  background: #1688c9;
+  color: #fff;
+  border: none;/*
+  border-top-left-radius: 7px;*/
+  padding: 8px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.btn-add:active {
+  background: #106da5;
+  transform: scale(.97);
+}
+
+/* =================================
+   TABEL
+================================= */
+
+.tabel-container {
+  width: 100%;
+  overflow: auto;
+  min-height: calc(100dvh - 277px);
+  max-height: calc(100dvh - 277px);/*
+  border-bottom: solid 1px #1688c950;*/
+  position: relative;
+  border: solid 1px #1688c950;
+  border-top: 0;/*
+  border-bottom: 0;*/
+}
+
+#tabelPenjualan {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;/*
+  min-height: 300px;*/
+}
+
+#tabelPenjualan thead tr {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+#tabelPenjualan td.splash {
+  position: relative;
+  background: #eaf5fc;
+  width: 100%;
+  height: calc(57dvh - 8px);
+  overflow: hidden;
+}
+
+#tabelPenjualan td.splash img {
+  display: block;
+  width: 100%;
+  height: auto;
+  position: absolute;
+  inset: 0;
+  top: -60px;
+  transform: scale(1.025);
+}
+
+#tabelPenjualan th,
+#tabelPenjualan td {
+  padding: 10px 4px;
+  text-align: center;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+#tabelPenjualan th {
+  background: #eaf5fc;
+  color: #1688c9;
+  font-weight: 600;
+}
+
+#tabelPenjualan td {
+  padding: 6px;
+  font-size: 14px;
+}
+
+#tabelPenjualan tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+#tabelPenjualan tbody tr:hover {
+  background: #eff6ff;
+}
+
+/* =================================
+   TOTAL PENJUALAN
+================================= */
+
+#totalPenjualan {
+  background: #eaf5fc;
+  font-weight: bold;
+  position: sticky;
+  bottom: 0;
+}
+
+#totalPenjualan td {
+  padding: 10px 4px;
+  color: #1688c9;
+  border-bottom: none;
+}
+
+/* =================================
+   TOMBOL EDIT & HAPUS
+================================= */
+
+.btn-edit,
+.btn-hapus {
+  border: solid 1px #0284c735;
+  border-radius: 3px;
+  padding: 2px;
+  font-size: 8px;
+  cursor: pointer;
+}
+
+.btn-edit {
+  background: #e0f2fe;
+  color: #0284c7;
+}
+
+.btn-hapus {
+  background: #fee2e2;
+  color: #dc2626;
+  border-color: #dc262635;
+}
+
+.btn-edit:active,
+.btn-hapus:active {
+  transform: scale(.95);
+}
+
+/* =================================
+   MODAL
+================================= */
+
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: #00000070;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+}
+
+.modal-content {
+  width: 100%;
+  max-width: 400px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 25px #00000025;
+  animation: modalMasuk .2s ease;
+}
+
+@keyframes modalMasuk {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.modal-content h3 {
+  font-size: 18px;
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+/* =================================
+   FORM INPUT
+================================= */
+
+#formPenjualan {
+  display: flex;
+  flex-direction: column;
+}
+
+#formPenjualan label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 7px;
+  color: #334155;
+}
+
+#formPenjualan input {
+  width: 100%;
+  height: 44px;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  margin-bottom: 17px;
+  font-family: inherit;
+  font-size: 16px;
+  color: #1e293b;
+  background: #fff;
+  outline: none;
+}
+
+#formPenjualan input:focus {
+  border-color: #1688c9;
+  box-shadow: 0 0 0 3px #1688c920;
+}
+
+#formPenjualan input::placeholder {
+  color: #94a3b8;
+}
+
+/* =================================
+   AKSI MODAL
+================================= */
+
+.aksi-modal {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 5px;
+}
+
+.aksi-modal button {
+  min-width: 85px;
+  padding: 11px 16px;
+  border: none;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#btnBatal {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+#btnSimpan {
+  background: #1688c9;
+  color: #fff;
+}
+
+#btnBatal:active,
+#btnSimpan:active {
+  transform: scale(.97);
+}
+
+
+
+/* =================================
+   FORM BELANJA & PENGELUARAN
+================================= */
+
+#formBelanja,
+#formPengeluaran {
+  display: flex;
+  flex-direction: column;
+}
+
+#formBelanja label,
+#formPengeluaran label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 7px;
+  color: #334155;
+}
+
+#formBelanja input,
+#formPengeluaran input {
+  width: 100%;
+  height: 44px;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  margin-bottom: 17px;
+  font-family: inherit;
+  font-size: 16px;
+  color: #1e293b;
+  background: #fff;
+  outline: none;
+}
+
+#formBelanja input:focus,
+#formPengeluaran input:focus {
+  border-color: #1688c9;
+  box-shadow: 0 0 0 3px #1688c920;
+}
+
+#formBelanja input::placeholder,
+#formPengeluaran input::placeholder {
+  color: #94a3b8;
+}
+
+#sumberDanaBelanja,
+#sumberDanaPengeluaran {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #1e293b;
+  font-size: 14px;
+  outline: none;
+  margin-bottom: 12px;
+}
+
+#sumberDanaBelanja:focus,
+#sumberDanaPengeluaran:focus {
+  border-color: #1688c9;
+}
+
+/* =================================
+   TOMBOL MODAL
+================================= */
+
+#formBelanja .aksi-modal,
+#formPengeluaran .aksi-modal {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 5px;
+}
+
+#formBelanja .aksi-modal button,
+#formPengeluaran .aksi-modal button {
+  min-width: 85px;
+  padding: 11px 16px;
+  border: none;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#btnBatalBelanja,
+#btnBatalPengeluaran {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+#formBelanja button[type="submit"],
+#formPengeluaran button[type="submit"] {
+  background: #1688c9;
+  color: #fff;
+}
+
+#formBelanja .aksi-modal button:active,
+#formPengeluaran .aksi-modal button:active {
+  transform: scale(.97);
+}
+
+
+
+
+#totalPenjualan td {
+  padding: 12px;
+  text-align: right;
+  font-weight: 600;
+  font-size: 14px;
+  background: #f8fafc;
+}
+
+#totalPenjualan td:first-child {
+  text-align: left;
+}
+
+#totalPenjualan .baris-total-judul td {
+  background: #e0f2fe;
+  color: #0369a1;
+  text-align: left;
+  font-weight: 700;
+}
+
+#totalPenjualan .baris-total-akhir td {
+  background: #dbeafe;
+  color: #1e40af;
+  font-weight: 700;
+}
+
+/* bagian card */
+
+/* ==============================
+   RINGKASAN KEUANGAN
+============================== */
+
+.ringkasan-keuangan {
+  background: white;
+  padding: 5px 0;
+  border-bottom: solid 1px #1688c950;
+  height: 202px;
+}
+
+.grid-ringkasan {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+}
+
+.card-ringkasan {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 5px;
+  min-width: 0;
+  min-height: 60px;
+  padding: 2px 7px;
+  border: none;
+  border-radius: 8px;
+  text-align: left;
+  font-family: inherit;
+}
+
+.card-ringkasan span {
+  font-size: 10px;
+  font-weight: 600;
+  opacity: 0.85;
+}
+
+.card-ringkasan strong {
+  font-size: 15px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.card-ringkasan small {
+  font-size: 11px;
+  opacity: 0.8;
+}
+
+/* WARNA CARD */
+
+.card-cash {
+  background: #e0f2fe;
+  color: #075985;
+}
+
+.card-gopay {
+  background: #f1eafe;
+  color: #6d28d9;
+}
+
+.card-sisa-transfer {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.card-belanja {
+  background: #fff7ed;
+  color: #9a3412;
+  cursor: pointer;
+}
+
+.card-pengeluaran {
+  background: #fef2f2;
+  color: #991b1b;
+  cursor: pointer;
+}
+
+.card-sisa {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.card-penjualan {
+  background: #c0e7ff;
+  color: #3730a3;
+  align-items: center;
+  padding: 10px;
+  grid-column: 1 / -1;
+  border-radius: 8px 8px 0 0;
+}
+
+.card-penjualan span {
+  font-size: 16px;
+}
+
+.card-penjualan strong {
+  font-size: 20px;
+}
+
+/* EFEK KLIK */
+
+.card-belanja:active,
+.card-pengeluaran:active {
+  transform: scale(0.98);
+}
+
+
+/* =================================
+   MODAL DETAIL BELANJA & PENGELUARAN
+================================= */
+
+#modalDetailBelanja .modal-content,
+#modalDetailPengeluaran .modal-content {
+  max-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+#daftarDetailBelanja,
+#daftarDetailPengeluaran {
+  overflow-y: auto;
+  flex: 1;
+  min-height: 0;
+  max-height: 55vh;
+}
+
+/* ITEM DETAIL */
+
+.item-detail {
+  padding: 12px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.item-detail .keterangan {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.item-detail .tanggal-detail {
+  font-size: 12px;
+  color: #64748b;
+  margin-top: 4px;
+}
+
+.item-detail .nominal-detail {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1688c9;
+  margin-top: 5px;
+}
+
+/* TOTAL DETAIL */
+
+.total-detail {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 0;
+  margin-top: 10px;
+  border-top: 1px solid #cbd5e1;
+  color: #1e293b;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.total-detail strong {
+  color: #1688c9;
+  font-size: 16px;
+}
+
+#btnTutupDetailBelanja,
+#btnTutupDetailPengeluaran {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.menu-container {
+  position: relative;
+}
+
+.menu-dropdown {
+  display: none;
+  position: absolute;
+  top: calc(100% + 14px);
+  right: -4px;
+  width: 200px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px #00000025;
+  padding: 5px;
+}
+
+.menu-dropdown.aktif {
+  display: block;
+}
+
+.menu-dropdown button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 11px 10px;
+  background: transparent;
+  border: none;
+  color: #1e293b;
+  text-align: left;
+  font-size: 14px;
+  border-radius: 5px;
+}
+
+.menu-dropdown button:active {
+  background: #f1f5f9;
+}
+
+/* MODAL PREVIEW BACKUP */
+
+.preview-backup {
+  width: 100%;/*
+  max-width: 480px;*/
+  padding: 22px;
+  border-radius: 14px;
+  box-sizing: border-box;
+}
+
+.header-preview {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.header-preview h3 {
+  margin: 0 0 5px;
+  font-size: 19px;
+  color: #1e293b;
+}
+
+.header-preview p {
+  margin: 0;
+  font-size: 12px;
+  color: #64748b;
+}
+
+.header-preview i {
+  font-size: 27px;
+  color: #1688c9;
+}
+
+.tanggal-preview {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px;
+  background: #f1f5f9;
+  border-radius: 8px;
+  font-size: 13px;
+  color: #475569;
+  margin-bottom: 15px;
+}
+
+.daftar-preview {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-bottom: 20px;
+}
+
+.baris-preview {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 13px 5px;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 14px;
+  color: #334155;
+}
+
+.baris-preview span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.baris-preview i {
+  color: #1688c9;
+  width: 18px;
+  text-align: center;
+}
+
+.baris-preview strong {
+  color: #1e293b;
+}
+
+#btnTutupPreviewBackup {
+  width: 100%;
+  padding: 11px;
+  border: none;
+  border-radius: 7px;
+  background: #1688c9;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.aksi-preview {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.aksi-preview button {
+  flex: 1;
+  padding: 12px 8px;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#btnTutupPreviewBackup {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+#btnPulihkanBackup {
+  background: #1688c9;
+  color: white;
+}
+
+/* MODAL PANDUAN */
+
+.isi-panduan {
+  max-height: 55vh;
+  overflow-y: auto;
+  margin: 18px 0;
+}
+
+.isi-panduan h4 {
+  font-size: 14px;
+  color: #1688c9;
+  margin: 16px 0 5px;
+}
+
+.isi-panduan p {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #475569;
+  margin: 0;
+}
+
+#btnTutupPanduan {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #1688c9;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* MODAL TENTANG APLIKASI */
+
+.isi-tentang {
+  text-align: center;
+  padding: 15px 5px;
+}
+
+.logo-tentang {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1688c9;
+  color: white;
+  border-radius: 16px;
+  font-size: 28px;
+}
+
+.isi-tentang h3 {
+  font-size: 19px;
+  color: #1e293b;
+  margin: 5px 0;
+}
+
+.isi-tentang p {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #64748b;
+}
+
+.versi-tentang {
+  display: inline-block;
+  padding: 6px 14px;
+  margin: 8px 0;
+  background: #e0f2fe;
+  color: #1688c9;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.isi-tentang .keterangan-tentang {
+  margin-top: 15px;
+  padding-top: 13px;
+  border-top: 1px solid #e2e8f0;
+}
+
+/* PERBAIKAN MODAL TENTANG */
+
+.isi-tentang {
+  text-align: center;
+  padding: 12px 0;
+}
+
+.logo-tentang {
+  width: 68px;
+  height: 68px;
+  margin: 0 auto 12px;
+  border-radius: 17px;
+  background: #1688c9;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+}
+
+.isi-tentang h2 {
+  font-size: 23px;
+  margin: 5px 0;
+  color: #1e293b;
+}
+
+.tagline-tentang {
+  font-size: 13px;
+  color: #64748b;
+  margin: 5px 0 12px;
+}
+
+.deskripsi-tentang {
+  margin: 15px 0;
+  padding: 12px;
+  background: #f8fafc;
+  border-radius: 9px;
+}
+
+.deskripsi-tentang p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #475569;
+}
+
+.fitur-tentang {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
+  margin: 15px 0;
+}
+
+.fitur-tentang div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 10px;
+  background: #f1f5f9;
+  border-radius: 8px;
+  font-size: 13px;
+  color: #334155;
+}
+
+.fitur-tentang i {
+  color: #1688c9;
+  font-size: 16px;
+  width: 20px;
+}
+
+.isi-tentang .keterangan-tentang {
+  border-top: 1px solid #e2e8f0;
+  padding-top: 13px;
+  margin-top: 16px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #64748b;
+}
+
+#btnTutupTentang {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #1688c9;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* MODAL CUSTOM */
+
+#modalAlertCustom {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+#modalAlertCustom .modal-content {
+  width: 90%;
+  max-width: 340px;
+  padding: 22px;
+  border-radius: 14px;
+  box-sizing: border-box;
+}
+
+#judulModalAlertCustom {
+  margin: 0 0 12px;
+  font-size: 18px;
+  color: #1e293b;
+}
+
+#pesanModalAlertCustom {
+  margin: 0 0 22px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #475569;
+}
+
+.aksi-modal-custom {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.aksi-modal-custom button {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#btnBatalAlertCustom {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+#btnLanjutAlertCustom {
+  background: #1688c9;
+  color: white;
+}
+
+/* MODAL ALERT CUSTOM */
+
+.alert-custom {
+  width: 88%;
+  max-width: 350px;
+  padding: 28px 22px 22px;
+  border-radius: 18px;
+  text-align: center;
+  box-sizing: border-box;
+  animation: munculAlert .25s ease;
+}
+
+.icon-alert-custom {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 17px;
+  border-radius: 50%;
+  background: #e0f2fe;
+  color: #1688c9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 29px;
+}
+
+.alert-custom h3 {
+  margin: 0 0 10px;
+  font-size: 19px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.alert-custom p {
+  margin: 0 0 25px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #64748b;
+}
+
+.aksi-modal-custom {
+  display: flex;
+  gap: 10px;
+}
+
+.aksi-modal-custom button {
+  flex: 1;
+  padding: 12px 8px;
+  border: none;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+#btnBatalAlertCustom {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+#btnLanjutAlertCustom {
+  background: #1688c9;
+  color: white;
+}
+
+@keyframes munculAlert {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(.96);
+  }
+  
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* BERHASIL */
+.icon-alert-custom.berhasil {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+/* PERINGATAN */
+.icon-alert-custom.peringatan {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+/* KESALAHAN */
+.icon-alert-custom.error {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+/* KONFIRMASI HAPUS */
+.icon-alert-custom.hapus {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+/* TOMBOL EDIT DAN HAPUS BELANJA */
+.btn-edit-belanja,
+.btn-hapus-belanja {
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-edit-belanja {
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+.btn-hapus-belanja {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.btn-edit-belanja:active,
+.btn-hapus-belanja:active {
+  transform: scale(0.94);
+}
+
+.sumber-dana-detail {
+  font-size: 12px;
+  color: #64748b;
+  margin-top: 2px;
+}
+
+:root[data-theme="dark"] .sumber-dana-detail {
+  color: #94a3b8;
+}
+
+.item-detail {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.item-detail .keterangan,
+.item-detail .tanggal-detail,
+.item-detail .nominal-detail {
+  text-align: left;
+}
+
+.item-detail .buttons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+  margin-left: auto;
+}
+
+.item-detail {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.info-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.item-detail .buttons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+/* MODE GELAP */
+:root[data-theme="dark"] .btn-edit-belanja {
+  background: #1e3a5f;
+  color: #93c5fd;
+}
+
+:root[data-theme="dark"] .btn-hapus-belanja {
+  background: #4c2525;
+  color: #fca5a5;
+}
+
+.btn-edit-pengeluaran,
+.btn-hapus-pengeluaran {
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-edit-pengeluaran {
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+.btn-hapus-pengeluaran {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+:root[data-theme="dark"] .btn-edit-pengeluaran {
+  background: #1e3a5f;
+  color: #93c5fd;
+}
+
+:root[data-theme="dark"] .btn-hapus-pengeluaran {
+  background: #4c2525;
+  color: #fca5a5;
+}
+
+.sumber-dana-detail {
+  display: inline-block;
+  width: fit-content;
+  padding: 3px 8px;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+.sumber-dana-detail.cash {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.sumber-dana-detail.rekening {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+/* MODE GELAP */
+:root[data-theme="dark"] .sumber-dana-detail.cash {
+  background: #14532d;
+  color: #bbf7d0;
+}
+
+:root[data-theme="dark"] .sumber-dana-detail.rekening {
+  background: #1e3a5f;
+  color: #bfdbfe;
+}
+
+/* =================================
+   TEMA GELAP - DASAR
+================================= */
+
+:root[data-theme="dark"] body {
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+:root[data-theme="dark"] #kontenPenjualan,
+:root[data-theme="dark"] .header-buttons,
+:root[data-theme="dark"] .ringkasan-keuangan {
+  background: #1e293b;
+  color: #e2e8f0;
+}
+
+/* TABEL */
+
+:root[data-theme="dark"] .tabel-container {
+  border-color: #334155;
+}
+
+:root[data-theme="dark"] #tabelPenjualan th {
+  background: #334155;
+  color: #7dd3fc;
+  border-color: #475569;
+}
+
+:root[data-theme="dark"] #tabelPenjualan td {
+  color: #e2e8f0;
+  border-color: #475569;
+}
+
+:root[data-theme="dark"] #tabelPenjualan tbody tr:nth-child(even) {
+  background: #263449;
+}
+
+:root[data-theme="dark"] #tabelPenjualan tbody tr:nth-child(odd) {
+  background: #1e293b;
+}
+
+:root[data-theme="dark"] #tabelPenjualan tbody tr:hover {
+  background: #334155;
+}
+
+/* TOTAL PENJUALAN */
+
+:root[data-theme="dark"] #totalPenjualan td {
+  background: #263449;
+  color: #e2e8f0;
+}
+
+:root[data-theme="dark"] #totalPenjualan .baris-total-judul td {
+  background: #164e63;
+  color: #bae6fd;
+}
+
+:root[data-theme="dark"] #totalPenjualan .baris-total-akhir td {
+  background: #1e3a5f;
+  color: #bfdbfe;
+}
+
+/* MENU DROPDOWN */
+
+:root[data-theme="dark"] .menu-dropdown {
+  background: #1e293b;
+}
+
+:root[data-theme="dark"] .menu-dropdown button {
+  color: #e2e8f0;
+}
+
+:root[data-theme="dark"] .menu-dropdown button:active {
+  background: #334155;
+}
+
+/* KARTU RINGKASAN */
+
+:root[data-theme="dark"] .card-cash {
+  background: #164e63;
+  color: #bae6fd;
+}
+
+:root[data-theme="dark"] .card-gopay {
+  background: #3b2764;
+  color: #ddd6fe;
+}
+
+:root[data-theme="dark"] .card-penjualan {
+  background: #1e3a5f;
+  color: #bfdbfe;
+}
+
+:root[data-theme="dark"] .card-belanja {
+  background: #542f1d;
+  color: #fed7aa;
+}
+
+:root[data-theme="dark"] .card-pengeluaran {
+  background: #571f2a;
+  color: #fecaca;
+}
+
+:root[data-theme="dark"] .card-sisa {
+  background: #14532d;
+  color: #bbf7d0;
+}
+
+:root[data-theme="dark"] .card-sisa-transfer {
+  background: #1e3a5f;
+  color: #bfdbfe;
+}
+
+:root[data-theme="dark"] .card-sisa-transfer span,
+:root[data-theme="dark"] .card-sisa-transfer strong {
+  color: #bfdbfe;
+}
+
+:root[data-theme="dark"] .card-penjualan {
+  background: #512b50;
+  color: #f5d0fe;
+}
+
+:root[data-theme="dark"] .card-penjualan span,
+:root[data-theme="dark"] .card-penjualan strong {
+  color: #f5d0fe;
+}
+
+/* =================================
+   TEMA GELAP - SEMUA MODAL
+================================= */
+
+:root[data-theme="dark"] .modal-content {
+  background: #1e293b;
+  color: #e2e8f0;
+}
+
+:root[data-theme="dark"] .modal-content h3,
+:root[data-theme="dark"] .modal-content h4 {
+  color: #f1f5f9;
+}
+
+/* FORM INPUT */
+
+:root[data-theme="dark"] .modal-content label {
+  color: #cbd5e1;
+}
+
+:root[data-theme="dark"] .modal-content input,
+:root[data-theme="dark"] .modal-content select,
+:root[data-theme="dark"] .modal-content textarea {
+  background: #0f172a;
+  color: #f1f5f9;
+  border-color: #475569;
+}
+
+:root[data-theme="dark"] .modal-content input::placeholder,
+:root[data-theme="dark"] .modal-content textarea::placeholder {
+  color: #94a3b8;
+}
+
+/* TEMA GELAP */
+:root[data-theme="dark"] #sumberDanaBelanja,
+:root[data-theme="dark"] #sumberDanaPengeluaran {
+  background: #1e293b;
+  color: #f1f5f9;
+  border-color: #475569;
+}
+
+/* TOMBOL BATAL */
+
+:root[data-theme="dark"] #btnBatal,
+:root[data-theme="dark"] #btnBatalBelanja,
+:root[data-theme="dark"] #btnBatalPengeluaran,
+:root[data-theme="dark"] #btnTutupDetailBelanja,
+:root[data-theme="dark"] #btnTutupDetailPengeluaran,
+:root[data-theme="dark"] #btnTutupPreviewBackup,
+:root[data-theme="dark"] #btnBatalAlertCustom {
+  background: #334155;
+  color: #e2e8f0;
+}
+
+/* DETAIL BELANJA & PENGELUARAN */
+
+:root[data-theme="dark"] .item-detail {
+  border-color: #475569;
+}
+
+:root[data-theme="dark"] .item-detail .keterangan,
+:root[data-theme="dark"] .total-detail {
+  color: #e2e8f0;
+}
+
+:root[data-theme="dark"] .item-detail .tanggal-detail {
+  color: #94a3b8;
+}
+
+/* PREVIEW BACKUP */
+
+:root[data-theme="dark"] .header-preview h3,
+:root[data-theme="dark"] .baris-preview,
+:root[data-theme="dark"] .baris-preview strong {
+  color: #e2e8f0;
+}
+
+:root[data-theme="dark"] .header-preview p {
+  color: #94a3b8;
+}
+
+:root[data-theme="dark"] .tanggal-preview,
+:root[data-theme="dark"] .deskripsi-tentang,
+:root[data-theme="dark"] .fitur-tentang div {
+  background: #334155;
+  color: #e2e8f0;
+}
+
+:root[data-theme="dark"] .baris-preview {
+  border-color: #475569;
+}
+
+/* PANDUAN */
+
+:root[data-theme="dark"] .isi-panduan p {
+  color: #cbd5e1;
+}
+
+/* TENTANG APLIKASI */
+
+:root[data-theme="dark"] .isi-tentang h2,
+:root[data-theme="dark"] .isi-tentang h3 {
+  color: #f1f5f9;
+}
+
+:root[data-theme="dark"] .isi-tentang p {
+  color: #cbd5e1;
+}
+
+:root[data-theme="dark"] .isi-tentang .keterangan-tentang {
+  border-color: #475569;
+}
+
+/* ALERT CUSTOM */
+
+:root[data-theme="dark"] .alert-custom h3 {
+  color: #f1f5f9;
+}
+
+:root[data-theme="dark"] .alert-custom p {
+  color: #cbd5e1;
+}
+
+:root[data-theme="dark"] #btnLanjutAlertCustom {
+  color: white;
+}/* =================================
+   PERBAIKAN KONTRAS TEKS MODAL
+================================= */
+
+/* Label pada semua modal */
+:root[data-theme="dark"] .modal-content label {
+  color: #f1f5f9 !important;
+}
+
+/* Judul modal */
+:root[data-theme="dark"] .modal-content h3,
+:root[data-theme="dark"] .modal-content h4 {
+  color: #f8fafc;
+}
+
+/* Teks keterangan dan pesan modal */
+:root[data-theme="dark"] .modal-content p {
+  color: #e2e8f0;
+}
+
+/* ALERT CUSTOM */
+:root[data-theme="dark"] .alert-custom h3 {
+  color: #ffffff;
+}
+
+:root[data-theme="dark"] .alert-custom p {
+  color: #f1f5f9;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Teks tanggal dan detail */
+:root[data-theme="dark"] .tanggal-preview,
+:root[data-theme="dark"] .item-detail .tanggal-detail {
+  color: #cbd5e1;
+}
+
+/* PERBAIKAN TEKS PESAN ALERT CUSTOM */
+
+:root[data-theme="dark"] #pesanModalAlertCustom {
+  color: #ffffff !important;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.7;
+}
+
+/* PERBAIKAN JUDUL ALERT CUSTOM */
+
+:root[data-theme="dark"] #judulModalAlertCustom {
+  color: #ffffff !important;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+/* =================================
+   MODAL PENGATURAN
+================================= */
+
+.isi-pengaturan {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 18px 0;
+}
+
+.item-pengaturan {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+}
+
+.item-pengaturan strong {
+  display: block;
+  font-size: 14px;
+  color: #1e293b;
+  margin-bottom: 5px;
+}
+
+.item-pengaturan p {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #64748b;
+  margin: 0;
+}
+
+/* TOGGLE SWITCH */
+
+.item-pengaturan input[type="checkbox"] {
+  appearance: none;
+  flex-shrink: 0;
+  width: 44px;
+  height: 25px;
+  margin: 0;
+  border-radius: 20px;
+  background: #cbd5e1;
+  position: relative;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.item-pengaturan input[type="checkbox"]::before {
+  content: "";
+  position: absolute;
+  width: 19px;
+  height: 19px;
+  background: white;
+  border-radius: 50%;
+  top: 3px;
+  left: 3px;
+  transition: .2s;
+}
+
+.item-pengaturan input[type="checkbox"]:checked {
+  background: #1688c9;
+}
+
+.item-pengaturan input[type="checkbox"]:checked::before {
+  transform: translateX(19px);
+}
+
+/* PILIHAN TEMA */
+
+#pilihTema {
+  padding: 9px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  background: white;
+  color: #1e293b;
+  font-size: 13px;
+  outline: none;
+}
+
+/* TOMBOL TUTUP */
+
+#btnTutupPengaturan {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #1688c9;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.baris-total-mingguan td {
+  font-weight: 750;
+  color: #1688c9;
+  padding-top: 10px!important;
+  padding-bottom: 10px!important;
+}
+
+#bulanLaporan {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #1e293b;
+  font-size: 14px;
+  margin-top: 6px;
+  margin-bottom: 16px;
+}
+
+#bulanLaporan:focus {
+  outline: none;
+  border-color: #1688c9;
+}
+
+/* MODE GELAP */
+:root[data-theme="dark"] #bulanLaporan {
+  background: #1e293b;
+  color: #f1f5f9;
+  border-color: #475569;
+}
+
+/* TOMBOL MODAL LAPORAN */
+#btnBatalLaporan,
+#btnBuatLaporan {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#btnBatalLaporan,
+#btnBatalPreview {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+#btnBuatLaporan,
+#btnBagikanLaporan {
+  background: #1688c9;
+  color: #fff;
+}
+
+/* DARK MODE */
+:root[data-theme="dark"] #btnBatalLaporan {
+  background: #334155;
+  color: #e2e8f0;
+}
+
+:root[data-theme="dark"] #btnBuatLaporan {
+  background: #1688c9;
+  color: #fff;
+}
+
+/* PRATINJAU LAPORAN */
+#isiPreviewLaporan {
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  max-height: 55vh;
+  overflow-y: auto;
+  padding: 14px;
+  border-radius: 8px;
+  background: #f1f5f9;
+  color: #1e293b;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 12px 0 18px;
+}
+
+:root[data-theme="dark"] #isiPreviewLaporan {
+  background: #1e293b;
+  color: #e2e8f0;
+}
