@@ -168,8 +168,8 @@ main {
 .tabel-container {
   width: 100%;
   overflow: auto;
-  min-height: calc(100dvh - 277px);
-  max-height: calc(100dvh - 277px);/*
+  min-height: calc(100dvh - 355px);
+  max-height: calc(100dvh - 355px);/*
   border-bottom: solid 1px #1688c950;*/
   position: relative;
   border: solid 1px #1688c950;
@@ -194,7 +194,7 @@ main {
   position: relative;
   background: #eaf5fc;
   width: 100%;
-  height: calc(57dvh - 8px);
+  height: calc(42dvh - 10px);
   overflow: hidden;
 }
 
@@ -204,7 +204,7 @@ main {
   height: auto;
   position: absolute;
   inset: 0;
-  top: -60px;
+  top: -83px;
   transform: scale(1.025);
 }
 
@@ -540,12 +540,12 @@ main {
   background: white;
   padding: 5px 0;
   border-bottom: solid 1px #1688c950;
-  height: 202px;
+  height: 280px;
 }
 
 .grid-ringkasan {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 5px;
 }
 
@@ -557,7 +557,7 @@ main {
   gap: 5px;
   min-width: 0;
   min-height: 60px;
-  padding: 2px 7px;
+  padding: 5px 12px;
   border: none;
   border-radius: 8px;
   text-align: left;
@@ -565,14 +565,14 @@ main {
 }
 
 .card-ringkasan span {
-  font-size: 10px;
+  font-size: 13px;
   font-weight: 600;
   opacity: 0.85;
 }
 
 .card-ringkasan strong {
-  font-size: 15px;
-  font-weight: 700;
+  font-size: 17px;
+  font-weight: 750;
   overflow-wrap: anywhere;
 }
 

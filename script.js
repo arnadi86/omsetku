@@ -203,7 +203,7 @@ function ambilDataPenjualan() {
 
     tampilkanPenjualan();
     tampilkanRingkasan();
-
+    
   };
 
 }
