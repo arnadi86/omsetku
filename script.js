@@ -45,7 +45,9 @@ const nominalPengeluaran = document.getElementById("nominalPengeluaran");
 /* CARD RINGKASAN */
 const cardTotalCash = document.getElementById("totalCash");
 const cardTotalGopay = document.getElementById("totalGopay");
+const totalHari = document.getElementById("totalHari");
 const cardTotalPenjualan = document.getElementById("totalSemuaPenjualan");
+const cardRataRataPerHari = document.getElementById("rataRataPerHari");
 const cardTotalBelanja = document.getElementById("totalBelanja");
 const cardTotalPengeluaran = document.getElementById("totalPengeluaran");
 const cardSisaCash = document.getElementById("sisaCash");
@@ -987,6 +989,8 @@ function tampilkanRingkasan() {
   
   const totalPenjualan = totalCash + totalGopay;
   
+  const rataPerHari = (totalPenjualan / penjualanBulan.length || 0);
+  
   const sisaCash = totalCash - belanjaCash - pengeluaranCash;
   
   const sisaTransfer = totalGopay - belanjaRekening - pengeluaranRekening;
@@ -996,7 +1000,9 @@ function tampilkanRingkasan() {
   
   cardTotalCash.textContent = rupiah(totalCash);
   cardTotalGopay.textContent = rupiah(totalGopay);
+  totalHari.textContent = `(${penjualanBulan.length} hari)`;
   cardTotalPenjualan.textContent = rupiah(totalPenjualan);
+  cardRataRataPerHari.textContent = rupiah(Math.floor(rataPerHari / 1000) * 1000);
   cardTotalBelanja.textContent = rupiah(totalBelanja);
   cardTotalPengeluaran.textContent = rupiah(totalPengeluaran);
   cardSisaCash.textContent = rupiah(sisaCash);
@@ -1241,7 +1247,7 @@ function perbaruiJudulBulan() {
   ];
   
   judulBulan.textContent =
-    `Penjualan ${namaBulan[bulanAktif]} ${tahunAktif}`;
+    `${namaBulan[bulanAktif]} ${tahunAktif}`;
 }
 
 const menuDropdown = document.getElementById("menuDropdown");

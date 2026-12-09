@@ -24,11 +24,11 @@
 
 <header>
   <div class="col header">
-    <div class="col">
+    <div class="col" style="gap:10px">
       <h2>OmsetKu</h2>
       <div class="navigasi-bulan">
         <button type="button" id="bulanSebelumnya">‹</button>
-        <h3 id="judulBulan">Penjualan Desember 2026</h3>
+        <h3 id="judulBulan">Desember 2026</h3>
         <button type="button" id="bulanBerikutnya">›</button>
       </div>
     </div>
@@ -98,15 +98,15 @@
       <span>Total Cash</span>
       <strong id="totalCash">Rp0</strong>
     </div>
-
-    <div class="card-ringkasan card-gopay">
-      <span>Total Transfer</span>
-      <strong id="totalGopay">Rp0</strong>
-    </div>
     
     <div class="card-ringkasan card-sisa">
       <span>Sisa Cash</span>
       <strong id="sisaCash">Rp0</strong>
+    </div>
+
+    <div class="card-ringkasan card-gopay">
+      <span>Total Transfer</span>
+      <strong id="totalGopay">Rp0</strong>
     </div>
     
     <div class="card-ringkasan card-sisa-transfer">
@@ -129,8 +129,15 @@
     </button>
     
     <div class="card-ringkasan card-penjualan">
-      <span>Total Penjualan</span>
-      <strong id="totalSemuaPenjualan">Rp0</strong>
+      <div>
+        <span>Penjualan <i id="totalHari">0 Hari</i></span>
+        <strong id="totalSemuaPenjualan">Rp0</strong>
+      </div>
+      
+      <div>
+        <span>Rata-Rata /Hari</span>
+        <strong id="rataRataPerHari">Rp0</strong>
+      </div>
     </div>
 
   </div>
