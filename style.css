@@ -194,7 +194,7 @@ main {
   position: relative;
   background: #eaf5fc;
   width: 100%;
-  height: calc(42dvh - 10px);
+  height: calc(44dvh - 10px);
   overflow: hidden;
 }
 

@@ -1918,14 +1918,22 @@ const saldoAwalRekeningInput = document.getElementById("saldoAwalRekening");
 const btnBatalSaldoAwal = document.getElementById("btnBatalSaldoAwal");
 const btnSimpanSaldoAwal = document.getElementById("btnSimpanSaldoAwal");
 
+saldoAwalCashInput.addEventListener("input", () => {
+  saldoAwalCashInput.value = formatRupiah(saldoAwalCashInput.value.replace(/\D/g, ""))
+});
+
+saldoAwalRekeningInput.addEventListener("input", () => {
+  saldoAwalRekeningInput.value = formatRupiah(saldoAwalRekeningInput.value.replace(/\D/g, ""))
+});
+
 // Buka modal saldo awal
 btnSaldoAwal.addEventListener("click", () => {
   
   saldoAwalCashInput.value =
-    localStorage.getItem("saldoAwalCash") || 0;
+    formatRupiah(localStorage.getItem("saldoAwalCash")) || 0;
   
   saldoAwalRekeningInput.value =
-    localStorage.getItem("saldoAwalRekening") || 0;
+    formatRupiah(localStorage.getItem("saldoAwalRekening")) || 0;
   
   modalSaldoAwal.style.display = "block";
   
@@ -1939,8 +1947,8 @@ btnBatalSaldoAwal.addEventListener("click", () => {
 // Simpan saldo awal
 btnSimpanSaldoAwal.addEventListener("click", () => {
   
-  const cash = Number(saldoAwalCashInput.value);
-  const rekening = Number(saldoAwalRekeningInput.value);
+  const cash = Number(saldoAwalCashInput.value.replace(/\D/g, ""));
+  const rekening = Number(saldoAwalRekeningInput.value.replace(/\D/g, ""));
   
   if (
     !Number.isFinite(cash) || cash < 0 ||
