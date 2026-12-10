@@ -956,6 +956,8 @@ function tampilkanRingkasan() {
   const belanjaBulan = dataBulanAktif(dataBelanja);
   const pengeluaranBulan = dataBulanAktif(dataPengeluaran);
   
+  console.log("penjualanBulan:", penjualanBulan)
+  
   // Periode bulan yang sedang dipilih
   const periodeAktif =
     `${tahunAktif}-${String(bulanAktif + 1).padStart(2, "0")}`;
@@ -1064,8 +1066,8 @@ function tampilkanRingkasan() {
   cardRataRataPerHari.textContent = rupiah(Math.floor(rataPerHari / 1000) * 1000);
   cardTotalBelanja.textContent = rupiah(totalBelanja);
   cardTotalPengeluaran.textContent = rupiah(totalPengeluaran);
-  cardSisaCash.textContent = rupiah(sisaCash);
-  cardSisaTransfer.textContent = rupiah(sisaTransfer);
+  cardSisaCash.textContent = penjualanBulan.length ? rupiah(sisaCash) : 0;
+  cardSisaTransfer.textContent = penjualanBulan.length ? rupiah(sisaTransfer) : 0;
 }
 
 /* =================================
