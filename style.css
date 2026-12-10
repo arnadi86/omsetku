@@ -13,7 +13,9 @@ body {
   background: #1688c9;
   color: #1e293b;
   font-size: 14px;
-  min-height: 100dvh;
+  max-height: 100dvh;
+  overflow: hidden;
+  position: relative;
 }
 
 hr {
