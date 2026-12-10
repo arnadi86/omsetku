@@ -956,24 +956,22 @@ function tampilkanRingkasan() {
   const belanjaBulan = dataBulanAktif(dataBelanja);
   const pengeluaranBulan = dataBulanAktif(dataPengeluaran);
   
-  /***** baru *****/
   // Periode bulan yang sedang dipilih
-const periodeAktif =
-  `${tahunAktif}-${String(bulanAktif + 1).padStart(2, "0")}`;
-
-// Ambil transaksi dari awal sampai bulan aktif
-const penjualanKumulatif = dataPenjualan.filter(item =>
-  item.tanggal.slice(0, 7) <= periodeAktif
-);
-
-const belanjaKumulatif = dataBelanja.filter(item =>
-  item.tanggal.slice(0, 7) <= periodeAktif
-);
-
-const pengeluaranKumulatif = dataPengeluaran.filter(item =>
-  item.tanggal.slice(0, 7) <= periodeAktif
-);
-  /***** batas baeu *****/
+  const periodeAktif =
+    `${tahunAktif}-${String(bulanAktif + 1).padStart(2, "0")}`;
+  
+  // Ambil transaksi dari awal sampai bulan aktif
+  const penjualanKumulatif = dataPenjualan.filter(item =>
+    item.tanggal.slice(0, 7) <= periodeAktif
+  );
+  
+  const belanjaKumulatif = dataBelanja.filter(item =>
+    item.tanggal.slice(0, 7) <= periodeAktif
+  );
+  
+  const pengeluaranKumulatif = dataPengeluaran.filter(item =>
+    item.tanggal.slice(0, 7) <= periodeAktif
+  );
   
   const totalCash = penjualanBulan.reduce(
     (total, item) => total + (item.cash || 0), 0
@@ -1013,109 +1011,48 @@ const pengeluaranKumulatif = dataPengeluaran.filter(item =>
   
   const rataPerHari = (totalPenjualan / penjualanBulan.length || 0);
   
-  /***** sisa cash tf baru *****/
   // Total penjualan cash dari awal sampai bulan aktif
-const penjualanCashKumulatif = penjualanKumulatif.reduce(
-  (total, item) => total + (item.cash || 0), 0
-);
-
-// Total penjualan transfer dari awal sampai bulan aktif
-const penjualanTransferKumulatif = penjualanKumulatif.reduce(
-  (total, item) => total + (item.gopay || 0), 0
-);
-
-// Belanja cash dan rekening secara kumulatif
-const belanjaCashKumulatif = belanjaKumulatif
-  .filter(item => !item.sumberDana || item.sumberDana === "cash")
-  .reduce((total, item) => total + (item.nominal || 0), 0);
-
-const belanjaRekeningKumulatif = belanjaKumulatif
-  .filter(item => item.sumberDana === "rekening")
-  .reduce((total, item) => total + (item.nominal || 0), 0);
-
-// Pengeluaran cash dan rekening secara kumulatif
-const pengeluaranCashKumulatif = pengeluaranKumulatif
-  .filter(item => !item.sumberDana || item.sumberDana === "cash")
-  .reduce((total, item) => total + (item.nominal || 0), 0);
-
-const pengeluaranRekeningKumulatif = pengeluaranKumulatif
-  .filter(item => item.sumberDana === "rekening")
-  .reduce((total, item) => total + (item.nominal || 0), 0);
-
-// Saldo berjalan
-const sisaCash =
-  penjualanCashKumulatif - belanjaCashKumulatif - pengeluaranCashKumulatif;
-
-const sisaTransfer =
-  penjualanTransferKumulatif - belanjaRekeningKumulatif - pengeluaranRekeningKumulatif;
-  /***** batas sisa cash tf baru *****/
-  /*
-  const sisaCash = totalCash - belanjaCash - pengeluaranCash;
-  
-  const sisaTransfer = totalGopay - belanjaRekening - pengeluaranRekening;
-  */
-  
-  const rupiah = angka =>
-    "Rp" + angka.toLocaleString("id-ID");
-  
-  cardTotalCash.textContent = rupiah(totalCash);
-  cardTotalGopay.textContent = rupiah(totalGopay);
-  totalHari.textContent = `(${penjualanBulan.length} hari)`;
-  cardTotalPenjualan.textContent = rupiah(totalPenjualan);
-  cardRataRataPerHari.textContent = rupiah(Math.floor(rataPerHari / 1000) * 1000);
-  cardTotalBelanja.textContent = rupiah(totalBelanja);
-  cardTotalPengeluaran.textContent = rupiah(totalPengeluaran);
-  cardSisaCash.textContent = rupiah(sisaCash);
-  cardSisaTransfer.textContent = rupiah(sisaTransfer);
-}
-/*
-function tampilkanRingkasan() {
-  
-  const penjualanBulan = dataBulanAktif(dataPenjualan);
-  const belanjaBulan = dataBulanAktif(dataBelanja);
-  const pengeluaranBulan = dataBulanAktif(dataPengeluaran);
-  
-  const totalCash = penjualanBulan.reduce(
+  const penjualanCashKumulatif = penjualanKumulatif.reduce(
     (total, item) => total + (item.cash || 0), 0
   );
   
-  const totalGopay = penjualanBulan.reduce(
+  // Total penjualan transfer dari awal sampai bulan aktif
+  const penjualanTransferKumulatif = penjualanKumulatif.reduce(
     (total, item) => total + (item.gopay || 0), 0
   );
   
-  const totalBelanja = belanjaBulan.reduce(
-    (total, item) => total + (item.nominal || 0), 0
-  );
-  
-  const totalPengeluaran = pengeluaranBulan.reduce(
-    (total, item) => total + (item.nominal || 0), 0
-  );
-  
-  // Hitung belanja berdasarkan sumber dana
-  const belanjaCash = belanjaBulan
+  // Belanja cash dan rekening secara kumulatif
+  const belanjaCashKumulatif = belanjaKumulatif
     .filter(item => !item.sumberDana || item.sumberDana === "cash")
     .reduce((total, item) => total + (item.nominal || 0), 0);
   
-  const belanjaRekening = belanjaBulan
+  const belanjaRekeningKumulatif = belanjaKumulatif
     .filter(item => item.sumberDana === "rekening")
     .reduce((total, item) => total + (item.nominal || 0), 0);
   
-  // Hitung pengeluaran berdasarkan sumber dana
-  const pengeluaranCash = pengeluaranBulan
+  // Pengeluaran cash dan rekening secara kumulatif
+  const pengeluaranCashKumulatif = pengeluaranKumulatif
     .filter(item => !item.sumberDana || item.sumberDana === "cash")
     .reduce((total, item) => total + (item.nominal || 0), 0);
   
-  const pengeluaranRekening = pengeluaranBulan
+  const pengeluaranRekeningKumulatif = pengeluaranKumulatif
     .filter(item => item.sumberDana === "rekening")
     .reduce((total, item) => total + (item.nominal || 0), 0);
   
-  const totalPenjualan = totalCash + totalGopay;
+  // Saldo berjalan
+  const saldoAwalCash =
+    Number(localStorage.getItem("saldoAwalCash")) || 0;
   
-  const rataPerHari = (totalPenjualan / penjualanBulan.length || 0);
+  const saldoAwalRekening =
+    Number(localStorage.getItem("saldoAwalRekening")) || 0;
   
-  const sisaCash = totalCash - belanjaCash - pengeluaranCash;
+  const sisaCash =
+    saldoAwalCash + penjualanCashKumulatif -
+    belanjaCashKumulatif - pengeluaranCashKumulatif;
   
-  const sisaTransfer = totalGopay - belanjaRekening - pengeluaranRekening;
+  const sisaTransfer =
+    saldoAwalRekening + penjualanTransferKumulatif -
+    belanjaRekeningKumulatif - pengeluaranRekeningKumulatif;
   
   const rupiah = angka =>
     "Rp" + angka.toLocaleString("id-ID");
@@ -1130,7 +1067,6 @@ function tampilkanRingkasan() {
   cardSisaCash.textContent = rupiah(sisaCash);
   cardSisaTransfer.textContent = rupiah(sisaTransfer);
 }
-*/
 
 /* =================================
    DETAIL BELANJA
@@ -1971,3 +1907,64 @@ if ("serviceWorker" in navigator) {
     }
   });
 }
+
+
+const btnSaldoAwal = document.getElementById("btnSaldoAwal");
+const modalSaldoAwal = document.getElementById("modalSaldoAwal");
+
+const saldoAwalCashInput = document.getElementById("saldoAwalCash");
+const saldoAwalRekeningInput = document.getElementById("saldoAwalRekening");
+
+const btnBatalSaldoAwal = document.getElementById("btnBatalSaldoAwal");
+const btnSimpanSaldoAwal = document.getElementById("btnSimpanSaldoAwal");
+
+// Buka modal saldo awal
+btnSaldoAwal.addEventListener("click", () => {
+  
+  saldoAwalCashInput.value =
+    localStorage.getItem("saldoAwalCash") || 0;
+  
+  saldoAwalRekeningInput.value =
+    localStorage.getItem("saldoAwalRekening") || 0;
+  
+  modalSaldoAwal.style.display = "block";
+  
+});
+
+// Tutup modal
+btnBatalSaldoAwal.addEventListener("click", () => {
+  modalSaldoAwal.style.display = "none";
+});
+
+// Simpan saldo awal
+btnSimpanSaldoAwal.addEventListener("click", () => {
+  
+  const cash = Number(saldoAwalCashInput.value);
+  const rekening = Number(saldoAwalRekeningInput.value);
+  
+  if (
+    !Number.isFinite(cash) || cash < 0 ||
+    !Number.isFinite(rekening) || rekening < 0
+  ) {
+    alertCustom(
+      "Peringatan",
+      "Nominal saldo tidak valid.",
+      false,
+      "peringatan"
+    );
+    return;
+  }
+  
+  localStorage.setItem("saldoAwalCash", cash);
+  localStorage.setItem("saldoAwalRekening", rekening);
+  
+  modalSaldoAwal.style.display = "none";
+  
+  alertCustom(
+    "Berhasil Disimpan",
+    "Saldo awal berhasil disimpan.",
+    false,
+    "berhasil"
+  );
+  
+});

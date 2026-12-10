@@ -1859,3 +1859,129 @@ main {
   background: #1e293b;
   color: #e2e8f0;
 }
+
+#btnSaldoAwal {
+  padding: 7px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #1688c9;
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+#btnSaldoAwal:active {
+  opacity: 0.8;
+}
+
+#modalSaldoAwal .modal-content>p {
+  font-size: 13px;
+  color: #64748b;
+  line-height: 1.5;
+  margin-bottom: 18px;
+}
+
+#modalSaldoAwal label {
+  display: block;
+  margin: 12px 0 6px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+#modalSaldoAwal input {
+  width: 100%;
+  box-sizing: border-box;
+}
+/* =================================
+   MODAL SALDO AWAL
+================================= */
+
+#modalSaldoAwal .modal-content {
+  max-width: 380px;
+}
+
+#modalSaldoAwal .modal-content>p {
+  font-size: 13px;
+  color: #64748b;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+#modalSaldoAwal label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  margin: 14px 0 7px;
+  color: #334155;
+}
+
+#modalSaldoAwal input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  background: #f8fafc;
+  color: #1e293b;
+  font-size: 15px;
+  outline: none;
+}
+
+#modalSaldoAwal input:focus {
+  border-color: #1688c9;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(22, 136, 201, 0.12);
+}
+
+#modalSaldoAwal .aksi-modal {
+  display: flex;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+#modalSaldoAwal .aksi-modal button {
+  flex: 1;
+  padding: 11px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#btnBatalSaldoAwal {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+#btnSimpanSaldoAwal {
+  background: #1688c9;
+  color: white;
+}
+
+/* MODE GELAP */
+
+[data-theme="gelap"] #modalSaldoAwal label {
+  color: #e2e8f0;
+}
+
+[data-theme="gelap"] #modalSaldoAwal .modal-content>p {
+  color: #94a3b8;
+}
+
+[data-theme="gelap"] #modalSaldoAwal input {
+  background: #1e293b;
+  border-color: #475569;
+  color: #f1f5f9;
+}
+
+[data-theme="gelap"] #modalSaldoAwal input:focus {
+  background: #0f172a;
+}
+
+[data-theme="gelap"] #btnBatalSaldoAwal {
+  background: #334155;
+  color: #e2e8f0;
+}
