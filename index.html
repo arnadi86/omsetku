@@ -22,89 +22,82 @@
 </head>
 <body>
 
-<header>
-  <div class="col header">
-    <div class="col" style="gap:10px">
-      <h2>OmsetKu</h2>
-      <div class="navigasi-bulan">
-        <i class="fa-solid fa-chevron-right"></i>
-        <!--
-        <button type="button" id="bulanSebelumnya">
-          <i class="fa-solid fa-chevron-left"></i>
-        </button>-->
-        <h3 id="judulBulan">Desember 2026</h3>
-        <!--<button type="button" id="bulanBerikutnya">
+  <header>
+    <div class="col header">
+      <div class="col" style="gap:10px">
+        <h2>OmsetKu</h2>
+        <div class="navigasi-bulan">
           <i class="fa-solid fa-chevron-right"></i>
-        </button>-->
+          <h3 id="judulBulan">Desember 2026</h3>
+        </div>
       </div>
-    </div>
-    
-    <div class="menu-container">
-      <button type="button" id="btnMenu">
-        <i class="fa-solid fa-bars"></i>
-      </button>
       
-      <div id="menuDropdown" class="menu-dropdown">
-        <button type="button" id="btnBackup">
-          <i class="fa-solid fa-download"></i>
-          Backup
+      <div class="menu-container">
+        <button type="button" id="btnMenu">
+          <i class="fa-solid fa-bars"></i>
         </button>
         
-        <button type="button" id="btnLihatBackup">
-          <i class="fa-solid fa-folder-open"></i>
-          Lihat Backup
-        </button>
-        
-        <button type="button" id="btnLaporan">
-          <i class="fa-solid fa-file-lines"></i>
-          Kirim Laporan
-        </button>
-        
-        <hr>
-        
-        <button type="button" id="btnHitungBarang">
-          <i class="fa-solid fa-calculator"></i>
-          Hitung Barang
-        </button>
-        
-        <button type="button" id="btnKasirCetak">
-          <i class="fa-solid fa-print"></i>
-          Cetak Struk
-        </button>
-        
-        <hr>
-        
-        <button type="button" id="btnPanduan">
-          <i class="fa-solid fa-book-open"></i>
-          Panduan Pengguna
-        </button>
-        
-        <button type="button" id="btnTentang">
-          <i class="fa-solid fa-circle-info"></i>
-          Tentang Aplikasi
-        </button>
-        
-        <hr>
-        
-        <button type="button" id="btnBagikan">
-          <i class="fa-solid fa-share-nodes"></i>
-          Bagikan Aplikasi
-        </button>
-        
-        <button type="button" id="btnSaweria">
-          <i class="fa-solid fa-heart"></i>
-          Dukungan Anda
-        </button>
+        <div id="menuDropdown" class="menu-dropdown">
+          <button type="button" id="btnBackup">
+            <i class="fa-solid fa-download"></i>
+            Backup
+          </button>
+          
+          <button type="button" id="btnLihatBackup">
+            <i class="fa-solid fa-folder-open"></i>
+            Lihat Backup
+          </button>
+          
+          <button type="button" id="btnLaporan">
+            <i class="fa-solid fa-file-lines"></i>
+            Kirim Laporan
+          </button>
+          
+          <hr>
+          
+          <button type="button" id="btnHitungBarang">
+            <i class="fa-solid fa-calculator"></i>
+            Hitung Barang
+          </button>
+          
+          <button type="button" id="btnKasirCetak">
+            <i class="fa-solid fa-print"></i>
+            Cetak Struk
+          </button>
+          
+          <hr>
+          
+          <button type="button" id="btnPanduan">
+            <i class="fa-solid fa-book-open"></i>
+            Panduan Pengguna
+          </button>
+          
+          <button type="button" id="btnTentang">
+            <i class="fa-solid fa-circle-info"></i>
+            Tentang Aplikasi
+          </button>
+          
+          <hr>
+          
+          <button type="button" id="btnBagikan">
+            <i class="fa-solid fa-share-nodes"></i>
+            Bagikan Aplikasi
+          </button>
+          
+          <button type="button" id="btnSaweria">
+            <i class="fa-solid fa-heart"></i>
+            Dukungan Anda
+          </button>
+        </div>
+        <input
+          type="file"
+          id="inputFileBackup"
+          accept=".json,application/json"
+          hidden
+        >
       </div>
-      <input
-        type="file"
-        id="inputFileBackup"
-        accept=".json,application/json"
-        hidden
-      >
     </div>
-  </div>
-</header>
+  </header>
 
   <main>
 
@@ -116,22 +109,22 @@
         <div class="grid-ringkasan">
       
           <div class="card-ringkasan card-cash">
-            <span>Total Cash</span>
+            <span>Penjualan Cash</span>
             <strong id="totalCash">Rp0</strong>
           </div>
           
           <div class="card-ringkasan card-sisa">
-            <span>Sisa Cash</span>
+            <span>Sisa Penjualan Cash</span>
             <strong id="sisaCash">Rp0</strong>
           </div>
       
           <div class="card-ringkasan card-gopay">
-            <span>Total Transfer</span>
+            <span>Penjualan Transfer</span>
             <strong id="totalGopay">Rp0</strong>
           </div>
           
           <div class="card-ringkasan card-sisa-transfer">
-            <span>Sisa Transfer</span>
+            <span>Sisa Penjualan Transfer</span>
             <strong id="sisaTransfer">Rp0</strong>
           </div>
           
@@ -192,468 +185,463 @@
         
     </section>
     
-      <div class="col header-buttons">
-        
-        <button type="button" id="btnTambah" class="btn-add">
-          <i class="fa-solid fa-plus"></i>
-          Penjualan
-        </button>
-        
-        <button type="button" id="btnPengeluaran" class="btn-add">
-          <i class="fa-solid fa-plus"></i>
-          Pengeluaran
-        </button>
-        
-        <button type="button" id="btnBelanja" class="btn-add">
-          <i class="fa-solid fa-plus"></i>
-          Belanja
-        </button>
-        
-        <button type="button" id="btnPengaturan" class="btn-add">
-          <i class="fa-solid fa-gear"></i>
-          Pengaturan
-        </button>
-        
-      </div>
+    <div class="col header-buttons">
+      
+      <button type="button" id="btnTambah" class="btn-add">
+        <i class="fa-solid fa-plus"></i>
+        Penjualan
+      </button>
+      
+      <button type="button" id="btnPengeluaran" class="btn-add">
+        <i class="fa-solid fa-plus"></i>
+        Pengeluaran
+      </button>
+      
+       <button type="button" id="btnBelanja" class="btn-add">
+        <i class="fa-solid fa-plus"></i>
+        Belanja
+      </button>
+      
+      <button type="button" id="btnPengaturan" class="btn-add">
+        <i class="fa-solid fa-gear"></i>
+        Pengaturan
+      </button>
+      
+    </div>
 
   </main>
 
   <div id="modalPenjualan" class="modal">
 
-  <div class="modal-content">
-
-    <h3 id="judulModal">Tambah Penjualan</h3>
-
-    <form id="formPenjualan">
-
-      <label>Tanggal</label>
-      <input type="date" id="tanggal" required>
-
-      <label>Cash (Rp)</label>
-      <input type="text" id="cash" inputmode="numeric" min="0" placeholder="Masukkan nominal" required>
-
-      <label>Transfer (Rp)</label>
-      <input type="text" id="gopay" inputmode="numeric" min="0" placeholder="Masukkan nominal">
-
-      <div class="aksi-modal">
-        <button type="button" id="btnBatal">Batal</button>
-        <button type="submit" id="btnSimpan">Simpan</button>
-      </div>
-
-    </form>
-
-  </div>
-
-</div>
-
-
-<!-- MODAL BELANJA -->
-<div id="modalBelanja" class="modal">
-  <div class="modal-content">
-
-    <h3>Tambah Belanja</h3>
-
-    <form id="formBelanja">
-
-      <label>Tanggal</label>
-      <input type="date" id="tanggalBelanja" required>
-
-      <label>Keterangan Belanja</label>
-      <input
-        type="text"
-        id="keteranganBelanja"
-        placeholder="Contoh: Belanja stok beras"
-        required
-      >
-
-      <label>Nominal (Rp)</label>
-      <input
-        type="text"
-        id="nominalBelanja"
-        min="0"
-        placeholder="Masukkan nominal"
-        inputmode="numeric"
-        required
-      >
-      
-      <label>Sumber Dana</label>
-      <select id="sumberDanaBelanja" required>
-        <option value="cash">Cash</option>
-        <option value="rekening">Rekening</option>
-      </select>
-
-      <div class="aksi-modal">
-        <button type="button" id="btnBatalBelanja">
-          Batal
-        </button>
-
-        <button type="submit">
-          Simpan
-        </button>
-      </div>
-
-    </form>
-    
-  </div>
-</div>
-
-
-<!-- MODAL PENGELUARAN -->
-<div id="modalPengeluaran" class="modal">
-  <div class="modal-content">
-
-    <h3>Tambah Pengeluaran</h3>
-
-    <form id="formPengeluaran">
-
-      <label>Tanggal</label>
-      <input type="date" id="tanggalPengeluaran" required>
-
-      <label>Keterangan Pengeluaran</label>
-      <input
-        type="text"
-        id="keteranganPengeluaran"
-        placeholder="Contoh: Bayar listrik"
-        required
-      >
-
-      <label>Nominal (Rp)</label>
-      <input
-        type="text"
-        id="nominalPengeluaran"
-        min="0"
-        placeholder="Masukkan nominal"
-        inputmode="numeric"
-        required
-      >
-      
-      <label>Sumber Dana</label>
-      <select id="sumberDanaPengeluaran" required>
-        <option value="cash">Cash</option>
-        <option value="rekening">Rekening</option>
-      </select>
-
-      <div class="aksi-modal">
-        <button type="button" id="btnBatalPengeluaran">
-          Batal
-        </button>
-
-        <button type="submit">
-          Simpan
-        </button>
-      </div>
-
-    </form>
-  </div>
-</div>
-
-
-<!-- MODAL DETAIL BELANJA -->
-<div id="modalDetailBelanja" class="modal">
-  <div class="modal-content">
-
-    <h3>Detail Belanja</h3>
-
-    <div id="daftarDetailBelanja">
-      <!-- Daftar belanja -->
+    <div class="modal-content">
+  
+      <h3 id="judulModal">Tambah Penjualan</h3>
+  
+      <form id="formPenjualan">
+  
+        <label>Tanggal</label>
+        <input type="date" id="tanggal" required>
+  
+        <label>Cash (Rp)</label>
+        <input type="text" id="cash" inputmode="numeric" min="0" placeholder="Masukkan nominal" required>
+  
+        <label>Transfer (Rp)</label>
+        <input type="text" id="gopay" inputmode="numeric" min="0" placeholder="Masukkan nominal">
+  
+        <div class="aksi-modal">
+          <button type="button" id="btnBatal">Batal</button>
+          <button type="submit" id="btnSimpan">Simpan</button>
+        </div>
+  
+      </form>
+  
     </div>
+  
+  </div>
 
-    <div class="total-detail">
-      <span>Total Belanja</span>
-      <strong id="totalDetailBelanja">Rp0</strong>
+  <!-- MODAL BELANJA -->
+  <div id="modalBelanja" class="modal">
+    <div class="modal-content">
+  
+      <h3>Tambah Belanja</h3>
+  
+      <form id="formBelanja">
+  
+        <label>Tanggal</label>
+        <input type="date" id="tanggalBelanja" required>
+  
+        <label>Keterangan Belanja</label>
+        <input
+          type="text"
+          id="keteranganBelanja"
+          placeholder="Contoh: Belanja stok beras"
+          required
+        >
+  
+        <label>Nominal (Rp)</label>
+        <input
+          type="text"
+          id="nominalBelanja"
+          min="0"
+          placeholder="Masukkan nominal"
+          inputmode="numeric"
+          required
+        >
+        
+        <label>Sumber Dana</label>
+        <select id="sumberDanaBelanja" required>
+          <option value="cash">Cash</option>
+          <option value="rekening">Rekening</option>
+        </select>
+  
+        <div class="aksi-modal">
+          <button type="button" id="btnBatalBelanja">
+            Batal
+          </button>
+  
+          <button type="submit">
+            Simpan
+          </button>
+        </div>
+  
+      </form>
+      
     </div>
-
-    <div class="aksi-modal">
-      <button type="button" id="btnTutupDetailBelanja">
+  </div>
+  
+  <!-- MODAL PENGELUARAN -->
+  <div id="modalPengeluaran" class="modal">
+    <div class="modal-content">
+  
+      <h3>Tambah Pengeluaran</h3>
+  
+      <form id="formPengeluaran">
+  
+        <label>Tanggal</label>
+        <input type="date" id="tanggalPengeluaran" required>
+  
+        <label>Keterangan Pengeluaran</label>
+        <input
+          type="text"
+          id="keteranganPengeluaran"
+          placeholder="Contoh: Bayar listrik"
+          required
+        >
+  
+        <label>Nominal (Rp)</label>
+        <input
+          type="text"
+          id="nominalPengeluaran"
+          min="0"
+          placeholder="Masukkan nominal"
+          inputmode="numeric"
+          required
+        >
+        
+        <label>Sumber Dana</label>
+        <select id="sumberDanaPengeluaran" required>
+          <option value="cash">Cash</option>
+          <option value="rekening">Rekening</option>
+        </select>
+  
+        <div class="aksi-modal">
+          <button type="button" id="btnBatalPengeluaran">
+            Batal
+          </button>
+  
+          <button type="submit">
+            Simpan
+          </button>
+        </div>
+  
+      </form>
+    </div>
+  </div>
+  
+  <!-- MODAL DETAIL BELANJA -->
+  <div id="modalDetailBelanja" class="modal">
+    <div class="modal-content">
+  
+      <h3>Detail Belanja</h3>
+  
+      <div id="daftarDetailBelanja">
+        <!-- Daftar belanja -->
+      </div>
+  
+      <div class="total-detail">
+        <span>Total Belanja</span>
+        <strong id="totalDetailBelanja">Rp0</strong>
+      </div>
+  
+      <div class="aksi-modal">
+        <button type="button" id="btnTutupDetailBelanja">
+          Tutup
+        </button>
+      </div>
+  
+    </div>
+  </div>
+  
+  <!-- MODAL DETAIL PENGELUARAN -->
+  <div id="modalDetailPengeluaran" class="modal">
+    <div class="modal-content">
+  
+      <h3>Detail Pengeluaran</h3>
+  
+      <div id="daftarDetailPengeluaran">
+        <!-- Daftar pengeluaran -->
+      </div>
+  
+      <div class="total-detail">
+        <span>Total Pengeluaran</span>
+        <strong id="totalDetailPengeluaran">Rp0</strong>
+      </div>
+  
+      <div class="aksi-modal">
+        <button type="button" id="btnTutupDetailPengeluaran">
+          Tutup
+        </button>
+      </div>
+  
+    </div>
+  </div>
+  
+  <div id="modalPreviewBackup" class="modal">
+    <div class="modal-content preview-backup">
+      
+      <div class="header-preview">
+        <div>
+          <h3>Informasi Backup</h3>
+          <p>Ringkasan data dalam file backup</p>
+        </div>
+        
+        <i class="fa-solid fa-shield-halved"></i>
+      </div>
+      
+      <div class="tanggal-preview">
+        <i class="fa-regular fa-calendar"></i>
+        <span id="tanggalBackup"></span>
+      </div>
+      
+      <div class="daftar-preview">
+        
+        <div class="baris-preview">
+          <span><i class="fa-solid fa-receipt"></i> Penjualan</span>
+          <strong id="jumlahPenjualanBackup">0</strong>
+        </div>
+        
+        <div class="baris-preview">
+          <span><i class="fa-solid fa-cart-shopping"></i> Belanja</span>
+          <strong id="jumlahBelanjaBackup">0</strong>
+        </div>
+        
+        <div class="baris-preview">
+          <span><i class="fa-solid fa-wallet"></i> Pengeluaran</span>
+          <strong id="jumlahPengeluaranBackup">0</strong>
+        </div>
+        
+      </div>
+      
+      <div class="aksi-preview">
+        <button type="button" id="btnTutupPreviewBackup">
+          Tutup
+        </button>
+        
+        <button type="button" id="btnPulihkanBackup">
+          <i class="fa-solid fa-rotate-left"></i>
+          Pulihkan Data
+        </button>
+      </div>
+      
+    </div>
+  </div>
+  
+  <div id="modalPanduan" class="modal">
+    <div class="modal-content">
+      
+      <h3>Panduan Penggunaan</h3>
+      
+      <div class="isi-panduan">
+        
+        <h4>1. Penjualan</h4>
+        <p>Catat jumlah uang Cash dan GoPay setelah toko selesai beroperasi.</p>
+        
+        <h4>2. Belanja</h4>
+        <p>Catat pembelian barang dagangan untuk mengetahui total modal belanja.</p>
+        
+        <h4>3. Pengeluaran</h4>
+        <p>Catat biaya operasional toko seperti listrik, transportasi, dan kebutuhan lainnya.</p>
+        
+        <h4>4. Ringkasan</h4>
+        <p>Lihat total penjualan, belanja, pengeluaran, dan sisa Cash pada halaman utama.</p>
+        
+        <h4>5. Backup</h4>
+        <p>Simpan salinan seluruh data OmsetKu agar dapat dipulihkan jika diperlukan.</p>
+        
+      </div>
+      
+      <button type="button" id="btnTutupPanduan">
         Tutup
       </button>
-    </div>
-
-  </div>
-</div>
-
-
-<!-- MODAL DETAIL PENGELUARAN -->
-<div id="modalDetailPengeluaran" class="modal">
-  <div class="modal-content">
-
-    <h3>Detail Pengeluaran</h3>
-
-    <div id="daftarDetailPengeluaran">
-      <!-- Daftar pengeluaran -->
-    </div>
-
-    <div class="total-detail">
-      <span>Total Pengeluaran</span>
-      <strong id="totalDetailPengeluaran">Rp0</strong>
-    </div>
-
-    <div class="aksi-modal">
-      <button type="button" id="btnTutupDetailPengeluaran">
-        Tutup
-      </button>
-    </div>
-
-  </div>
-</div>
-
-
-<div id="modalPreviewBackup" class="modal">
-  <div class="modal-content preview-backup">
-    
-    <div class="header-preview">
-      <div>
-        <h3>Informasi Backup</h3>
-        <p>Ringkasan data dalam file backup</p>
-      </div>
-      
-      <i class="fa-solid fa-shield-halved"></i>
-    </div>
-    
-    <div class="tanggal-preview">
-      <i class="fa-regular fa-calendar"></i>
-      <span id="tanggalBackup"></span>
-    </div>
-    
-    <div class="daftar-preview">
-      
-      <div class="baris-preview">
-        <span><i class="fa-solid fa-receipt"></i> Penjualan</span>
-        <strong id="jumlahPenjualanBackup">0</strong>
-      </div>
-      
-      <div class="baris-preview">
-        <span><i class="fa-solid fa-cart-shopping"></i> Belanja</span>
-        <strong id="jumlahBelanjaBackup">0</strong>
-      </div>
-      
-      <div class="baris-preview">
-        <span><i class="fa-solid fa-wallet"></i> Pengeluaran</span>
-        <strong id="jumlahPengeluaranBackup">0</strong>
-      </div>
       
     </div>
-    
-    <div class="aksi-preview">
-      <button type="button" id="btnTutupPreviewBackup">
-        Tutup
-      </button>
-      
-      <button type="button" id="btnPulihkanBackup">
-        <i class="fa-solid fa-rotate-left"></i>
-        Pulihkan Data
-      </button>
-    </div>
-    
-  </div>
-</div>
-
-<div id="modalPanduan" class="modal">
-  <div class="modal-content">
-    
-    <h3>Panduan Penggunaan</h3>
-    
-    <div class="isi-panduan">
-      
-      <h4>1. Penjualan</h4>
-      <p>Catat jumlah uang Cash dan GoPay setelah toko selesai beroperasi.</p>
-      
-      <h4>2. Belanja</h4>
-      <p>Catat pembelian barang dagangan untuk mengetahui total modal belanja.</p>
-      
-      <h4>3. Pengeluaran</h4>
-      <p>Catat biaya operasional toko seperti listrik, transportasi, dan kebutuhan lainnya.</p>
-      
-      <h4>4. Ringkasan</h4>
-      <p>Lihat total penjualan, belanja, pengeluaran, dan sisa Cash pada halaman utama.</p>
-      
-      <h4>5. Backup</h4>
-      <p>Simpan salinan seluruh data OmsetKu agar dapat dipulihkan jika diperlukan.</p>
-      
-    </div>
-    
-    <button type="button" id="btnTutupPanduan">
-      Tutup
-    </button>
-    
-  </div>
-</div>
-
-<div id="modalTentang" class="modal">
-  <div class="modal-content preview-backup">
-    
-    <div class="header-preview">
-      <div>
-        <h3>Tentang OmsetKu</h3>
-        <p>Catatan Penjualan Harian Toko</p>
-      </div>
-      
-      <i class="fa-solid fa-store"></i>
-    </div>
-    
-<div class="isi-tentang">
-  
-  <div class="logo-tentang">
-    <i class="fa-solid fa-chart-line"></i>
   </div>
   
-  <h2>OmsetKu</h2>
-  
-  <p class="tagline-tentang">
-    Catatan Penjualan Harian Toko
-  </p>
-  
-  <div class="versi-tentang">
-    <i class="fa-solid fa-code-branch"></i>
-    Versi 1.0
-  </div>
-  
-  <div class="deskripsi-tentang">
-    <p>
-      OmsetKu adalah aplikasi sederhana untuk membantu
-      pemilik toko mencatat dan memantau aktivitas
-      keuangan harian dengan lebih mudah.
+  <div id="modalTentang" class="modal">
+    <div class="modal-content preview-backup">
+      
+      <div class="header-preview">
+        <div>
+          <h3>Tentang OmsetKu</h3>
+          <p>Catatan Penjualan Harian Toko</p>
+        </div>
+        
+        <i class="fa-solid fa-store"></i>
+      </div>
+      
+  <div class="isi-tentang">
+    
+    <div class="logo-tentang">
+      <i class="fa-solid fa-chart-line"></i>
+    </div>
+    
+    <h2>OmsetKu</h2>
+    
+    <p class="tagline-tentang">
+      Catatan Penjualan Harian Toko
     </p>
+    
+    <div class="versi-tentang">
+      <i class="fa-solid fa-code-branch"></i>
+      Versi 1.0
+    </div>
+    
+    <div class="deskripsi-tentang">
+      <p>
+        OmsetKu adalah aplikasi sederhana untuk membantu
+        pemilik toko mencatat dan memantau aktivitas
+        keuangan harian dengan lebih mudah.
+      </p>
+    </div>
+    
+    <div class="fitur-tentang">
+      
+      <div>
+        <i class="fa-solid fa-receipt"></i>
+        <span>Penjualan</span>
+      </div>
+      
+      <div>
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span>Belanja</span>
+      </div>
+      
+      <div>
+        <i class="fa-solid fa-wallet"></i>
+        <span>Pengeluaran</span>
+      </div>
+      
+      <div>
+        <i class="fa-solid fa-cloud-arrow-down"></i>
+        <span>Backup Data</span>
+      </div>
+      
+    </div>
+    
+    <p class="keterangan-tentang">
+      Dibuat untuk membantu pencatatan keuangan toko
+      menjadi lebih praktis dan teratur.
+    </p>
+    
+  </div>
+      
+      <button type="button" id="btnTutupTentang">
+        Tutup
+      </button>
+      
+    </div>
   </div>
   
-  <div class="fitur-tentang">
-    
+  <div id="modalAlertCustom" class="modal">
+    <div class="modal-content alert-custom">
+      
+      <div class="icon-alert-custom" id="iconAlertCustom">
+        <i class="fa-solid fa-circle-info"></i>
+      </div>
+      
+      <h3 id="judulModalAlertCustom">Informasi</h3>
+      
+      <p id="pesanModalAlertCustom"></p>
+      
+      <div class="aksi-modal-custom">
+        
+        <button type="button" id="btnBatalAlertCustom">
+          Batal
+        </button>
+        
+        <button type="button" id="btnLanjutAlertCustom">
+          Lanjut
+        </button>
+        
+      </div>
+      
+    </div>
+  </div>
+  
+  <div id="modalPengaturan" class="modal">
+    <div class="modal-content">
+      
+      <h3>Pengaturan</h3>
+      
+      <div class="isi-pengaturan">
+        
+  <div class="item-pengaturan">
     <div>
-      <i class="fa-solid fa-receipt"></i>
-      <span>Penjualan</span>
+      <strong>Pengingat Backup</strong>
+      <p>Ingatkan untuk melakukan backup setiap 7 hari.</p>
     </div>
     
+    <input type="checkbox" id="togglePengingatBackup" checked>
+  </div>
+  
+  <div class="item-pengaturan">
     <div>
-      <i class="fa-solid fa-cart-shopping"></i>
-      <span>Belanja</span>
+      <strong>Tema Aplikasi</strong>
+      <p>Pilih tampilan aplikasi.</p>
     </div>
     
-    <div>
-      <i class="fa-solid fa-wallet"></i>
-      <span>Pengeluaran</span>
+    <select id="pilihTema">
+      <option value="terang">Terang</option>
+      <option value="gelap">Gelap</option>
+    </select>
+  </div>
+        
+      </div>
+      
+      <button type="button" id="btnTutupPengaturan">
+        Tutup
+      </button>
+      
     </div>
-    
-    <div>
-      <i class="fa-solid fa-cloud-arrow-down"></i>
-      <span>Backup Data</span>
-    </div>
-    
   </div>
   
-  <p class="keterangan-tentang">
-    Dibuat untuk membantu pencatatan keuangan toko
-    menjadi lebih praktis dan teratur.
-  </p>
-  
-</div>
-    
-    <button type="button" id="btnTutupTentang">
-      Tutup
-    </button>
-    
-  </div>
-</div>
-
-<div id="modalAlertCustom" class="modal">
-  <div class="modal-content alert-custom">
-    
-    <div class="icon-alert-custom" id="iconAlertCustom">
-      <i class="fa-solid fa-circle-info"></i>
+  <div id="modalLaporan" class="modal">
+    <div class="modal-content">
+      <h3>Kirim Laporan</h3>
+      
+      <label for="bulanLaporan">Pilih Bulan</label>
+      <input type="month" id="bulanLaporan" required>
+      
+      <div class="aksi-modal">
+        <button type="button" id="btnBatalLaporan">
+          Batal
+        </button>
+        
+        <button type="button" id="btnBuatLaporan">
+          Lanjutkan
+        </button>
+      </div>
     </div>
-    
-    <h3 id="judulModalAlertCustom">Informasi</h3>
-    
-    <p id="pesanModalAlertCustom"></p>
-    
-    <div class="aksi-modal-custom">
-      
-      <button type="button" id="btnBatalAlertCustom">
-        Batal
-      </button>
-      
-      <button type="button" id="btnLanjutAlertCustom">
-        Lanjut
-      </button>
-      
-    </div>
-    
-  </div>
-</div>
-
-<div id="modalPengaturan" class="modal">
-  <div class="modal-content">
-    
-    <h3>Pengaturan</h3>
-    
-    <div class="isi-pengaturan">
-      
-<div class="item-pengaturan">
-  <div>
-    <strong>Pengingat Backup</strong>
-    <p>Ingatkan untuk melakukan backup setiap 7 hari.</p>
   </div>
   
-  <input type="checkbox" id="togglePengingatBackup" checked>
-</div>
-
-<div class="item-pengaturan">
-  <div>
-    <strong>Tema Aplikasi</strong>
-    <p>Pilih tampilan aplikasi.</p>
-  </div>
-  
-  <select id="pilihTema">
-    <option value="terang">Terang</option>
-    <option value="gelap">Gelap</option>
-  </select>
-</div>
+  <div id="modalPreviewLaporan" class="modal">
+    <div class="modal-content">
+      <h3>Pratinjau Laporan</h3>
       
-    </div>
-    
-    <button type="button" id="btnTutupPengaturan">
-      Tutup
-    </button>
-    
-  </div>
-</div>
-
-<div id="modalLaporan" class="modal">
-  <div class="modal-content">
-    <h3>Kirim Laporan</h3>
-    
-    <label for="bulanLaporan">Pilih Bulan</label>
-    <input type="month" id="bulanLaporan" required>
-    
-    <div class="aksi-modal">
-      <button type="button" id="btnBatalLaporan">
-        Batal
-      </button>
+      <pre id="isiPreviewLaporan"></pre>
       
-      <button type="button" id="btnBuatLaporan">
-        Lanjutkan
-      </button>
+      <div class="aksi-modal">
+        <button type="button" id="btnBatalPreview">
+          Kembali
+        </button>
+        
+        <button type="button" id="btnBagikanLaporan">
+          <i class="fa-solid fa-share-nodes"></i>
+          Bagikan
+        </button>
+      </div>
     </div>
   </div>
-</div>
-
-<div id="modalPreviewLaporan" class="modal">
-  <div class="modal-content">
-    <h3>Pratinjau Laporan</h3>
-    
-    <pre id="isiPreviewLaporan"></pre>
-    
-    <div class="aksi-modal">
-      <button type="button" id="btnBatalPreview">
-        Kembali
-      </button>
-      
-      <button type="button" id="btnBagikanLaporan">
-        <i class="fa-solid fa-share-nodes"></i>
-        Bagikan
-      </button>
-    </div>
-  </div>
-</div>
 
   <script src="./script.js"></script>
 
