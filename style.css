@@ -16,6 +16,10 @@ body {
   min-height: 100dvh;
 }
 
+hr {
+  border-color: #55555510;
+}
+
 /* =================================
    HEADER
 ================================= */
@@ -63,6 +67,7 @@ header h2 {
 .navigasi-bulan {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 5px;
 }
 
@@ -72,13 +77,8 @@ header h2 {
   white-space: nowrap;
 }
 
-.navigasi-bulan button {
-  background: transparent;
-  border: none;
-  color: white;
-  font-size: 23px;
-  padding: 0 4px;
-  cursor: pointer;
+.navigasi-bulan i {
+  font-size: 12px;
 }
 
 /* =================================
@@ -204,7 +204,7 @@ main {
   height: auto;
   position: absolute;
   inset: 0;
-  top: -83px;
+  top: -60px;
   transform: scale(1.025);
 }
 
@@ -219,6 +219,21 @@ main {
   background: #eaf5fc;
   color: #1688c9;
   font-weight: 600;
+}
+
+#tabelPenjualan th:nth-child(1),
+#tabelPenjualan th:nth-child(5) {
+  padding: 0;
+}
+
+#tabelPenjualan th button {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  padding: 6px;
+  margin: 0;
+  font-size: 14px;
+  color: #1688c9;
 }
 
 #tabelPenjualan td {

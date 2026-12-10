@@ -27,9 +27,15 @@
     <div class="col" style="gap:10px">
       <h2>OmsetKu</h2>
       <div class="navigasi-bulan">
-        <button type="button" id="bulanSebelumnya">‹</button>
+        <i class="fa-solid fa-chevron-right"></i>
+        <!--
+        <button type="button" id="bulanSebelumnya">
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>-->
         <h3 id="judulBulan">Desember 2026</h3>
-        <button type="button" id="bulanBerikutnya">›</button>
+        <!--<button type="button" id="bulanBerikutnya">
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>-->
       </div>
     </div>
     
@@ -54,6 +60,20 @@
           Kirim Laporan
         </button>
         
+        <hr>
+        
+        <button type="button" id="btnHitungBarang">
+          <i class="fa-solid fa-calculator"></i>
+          Hitung Barang
+        </button>
+        
+        <button type="button" id="btnKasirCetak">
+          <i class="fa-solid fa-print"></i>
+          Cetak Struk
+        </button>
+        
+        <hr>
+        
         <button type="button" id="btnPanduan">
           <i class="fa-solid fa-book-open"></i>
           Panduan Pengguna
@@ -63,6 +83,8 @@
           <i class="fa-solid fa-circle-info"></i>
           Tentang Aplikasi
         </button>
+        
+        <hr>
         
         <button type="button" id="btnBagikan">
           <i class="fa-solid fa-share-nodes"></i>
@@ -88,73 +110,78 @@
 
     <section id="kontenPenjualan">
       
-
-<!-- RINGKASAN KEUANGAN -->
-<section class="ringkasan-keuangan">
-
-  <div class="grid-ringkasan">
-
-    <div class="card-ringkasan card-cash">
-      <span>Total Cash</span>
-      <strong id="totalCash">Rp0</strong>
-    </div>
-    
-    <div class="card-ringkasan card-sisa">
-      <span>Sisa Cash</span>
-      <strong id="sisaCash">Rp0</strong>
-    </div>
-
-    <div class="card-ringkasan card-gopay">
-      <span>Total Transfer</span>
-      <strong id="totalGopay">Rp0</strong>
-    </div>
-    
-    <div class="card-ringkasan card-sisa-transfer">
-      <span>Sisa Transfer</span>
-      <strong id="sisaTransfer">Rp0</strong>
-    </div>
-    
-    <button type="button" id="cardBelanja"
-      class="card-ringkasan card-belanja">
-      <span>Total Belanja</span>
-      <strong id="totalBelanja">Rp0</strong>
-      <small>Lihat detail</small>
-    </button>
-    
-    <button type="button" id="cardPengeluaran"
-      class="card-ringkasan card-pengeluaran">
-      <span>Total Pengeluaran</span>
-      <strong id="totalPengeluaran">Rp0</strong>
-      <small>Lihat detail</small>
-    </button>
-    
-    <div class="card-ringkasan card-penjualan">
-      <div>
-        <span>Penjualan <i id="totalHari">0 Hari</i></span>
-        <strong id="totalSemuaPenjualan">Rp0</strong>
-      </div>
+      <!-- RINGKASAN KEUANGAN -->
+      <section class="ringkasan-keuangan">
       
-      <div>
-        <span>Rata-Rata /Hari</span>
-        <strong id="rataRataPerHari">Rp0</strong>
-      </div>
-    </div>
-
-  </div>
-
-</section>
-
+        <div class="grid-ringkasan">
+      
+          <div class="card-ringkasan card-cash">
+            <span>Total Cash</span>
+            <strong id="totalCash">Rp0</strong>
+          </div>
+          
+          <div class="card-ringkasan card-sisa">
+            <span>Sisa Cash</span>
+            <strong id="sisaCash">Rp0</strong>
+          </div>
+      
+          <div class="card-ringkasan card-gopay">
+            <span>Total Transfer</span>
+            <strong id="totalGopay">Rp0</strong>
+          </div>
+          
+          <div class="card-ringkasan card-sisa-transfer">
+            <span>Sisa Transfer</span>
+            <strong id="sisaTransfer">Rp0</strong>
+          </div>
+          
+          <button type="button" id="cardBelanja"
+            class="card-ringkasan card-belanja">
+            <span>Total Belanja</span>
+            <strong id="totalBelanja">Rp0</strong>
+            <small>Lihat detail</small>
+          </button>
+          
+          <button type="button" id="cardPengeluaran"
+            class="card-ringkasan card-pengeluaran">
+            <span>Total Pengeluaran</span>
+            <strong id="totalPengeluaran">Rp0</strong>
+            <small>Lihat detail</small>
+          </button>
+          
+          <div class="card-ringkasan card-penjualan">
+            <div>
+              <span>Penjualan <i id="totalHari">0 Hari</i></span>
+              <strong id="totalSemuaPenjualan">Rp0</strong>
+            </div>
+            
+            <div>
+              <span>Rata-Rata /Hari</span>
+              <strong id="rataRataPerHari">Rp0</strong>
+            </div>
+          </div>
+      
+        </div>
+      
+      </section>
 
       <div class="tabel-container">
         <table id="tabelPenjualan">
-
           <thead>
             <tr>
-              <th>TGL</th>
+              <th>
+              <button type="button" id="bulanSebelumnya">
+                <i class="fa-solid fa-chevron-left"></i>
+              </button>
+              </th>
               <th>Cash</th>
               <th>Transfer</th>
               <th>Penjualan</th>
-              <th>Aksi</th>
+              <th>
+                <button type="button" id="bulanBerikutnya">
+                  <i class="fa-solid fa-chevron-right"></i>
+                </button>
+              </th>
             </tr>
           </thead>
           <tbody id="daftarPenjualan">
@@ -162,11 +189,6 @@
           </tbody>
         </table>
       </div>
-
-        <!--<button type="button" id="btnTambah" class="btn-add">
-          <i class="fa-solid fa-plus"></i>
-          Penjualan
-        </button>-->
         
     </section>
     

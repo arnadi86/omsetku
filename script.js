@@ -74,6 +74,9 @@ const jumlahPenjualanBackup = document.getElementById("jumlahPenjualanBackup");
 const jumlahBelanjaBackup = document.getElementById("jumlahBelanjaBackup");
 const jumlahPengeluaranBackup = document.getElementById("jumlahPengeluaranBackup");
 
+const btnHitungBarang = document.getElementById("btnHitungBarang");
+const btnKasirCetak = document.getElementById("btnKasirCetak");
+
 
 /* =====================================
    VARIABEL GLOBAL
@@ -1706,6 +1709,20 @@ function aturTema(tema) {
 function formatRupiah(angka) {
   return Number(angka || 0).toLocaleString("id-ID");
 }
+
+btnHitungBarang.addEventListener("click", () => {
+  window.open(
+    "https://arnadi86.github.io/hitung-barang/",
+    "_blank"
+  );
+});
+
+btnKasirCetak.addEventListener("click", () => {
+  window.open(
+    "https://arnadi86.github.io/kasir-cetak/",
+    "_blank"
+  );
+});
 
 btnSaweria.addEventListener("click", () => {
   window.open(
