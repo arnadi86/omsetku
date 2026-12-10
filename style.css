@@ -168,8 +168,8 @@ main {
 .tabel-container {
   width: 100%;
   overflow: auto;
-  min-height: calc(100dvh - 375px);
-  max-height: calc(100dvh - 375px);/*
+  min-height: calc(100dvh - 400px);
+  max-height: calc(100dvh - 400px);/*
   border-bottom: solid 1px #1688c950;*/
   position: relative;
   border: solid 1px #1688c950;
